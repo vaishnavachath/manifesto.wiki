@@ -15,7 +15,7 @@ ADC 5 Click,https://www.mikroe.com/adc-5-click,OKAY,CONFIG_AD7476,SIMPLE_SPI,UNU
 ADC 6 Click,https://www.mikroe.com/adc-6-click,TESTING,CONFIG_AD7124,SPI_IRQ,INPUT,UNUSED,UNUSED,ad7124-8,,SPI_MODE_0,5000000,MIKROBUS_GPIO_RST,IRQ_TYPE_EDGE_FALLING
 ADC 8 Click,https://www.mikroe.com/adc-8-click,OKAY,CONFIG_TI_ADS1015,SIMPLE_I2C,UNUSED,UNUSED,UNUSED,ads1115,0x48,,,,
 ADC Click,https://www.mikroe.com/adc-click,OKAY,CONFIG_MCP320X,SIMPLE_SPI,UNUSED,UNUSED,UNUSED,mcp3204,,SPI_MODE_0,1000000,,
-Air Quality 3 Click,https://www.mikroe.com/air-quality-3-click,TESTING,CONFIG_CCS811 ,SIMPLE_I2C,UNUSED,UNUSED,UNUSED,ccs811,0x5a,,,,
+Air Quality 3 Click,https://www.mikroe.com/air-quality-3-click,OKAY(v3),CONFIG_CCS811 ,SIMPLE_I2C,UNUSED,UNUSED,UNUSED,ccs811,0x5a,,,,
 Alcohol 2 Click,https://www.mikroe.com/alcohol-2-click,OKAY,CONFIG_SENSORS_MCP3021,SIMPLE_I2C,LOW,UNUSED,UNUSED,mcp3221,0x4d,,,,
 Alcohol 3 Click,https://www.mikroe.com/alcohol-3-click,OKAY,CONFIG_SENSORS_MCP3021,SIMPLE_I2C,UNUSED,UNUSED,UNUSED,mcp3221,0x4d,,,,
 Altitude 3 Click,https://www.mikroe.com/altitude-3-click,OKAY,CONFIG_ICP10100,SIMPLE_I2C,UNUSED,UNUSED,UNUSED,icp10100,0x63,,,,
@@ -63,7 +63,7 @@ OLEDW Click,https://www.mikroe.com/oled-w-click,FAIL,CONFIG_FB_TFT_SSD1306,SIMPL
 Ozone 2 Click,https://www.mikroe.com/ozone-2-click,OKAY,CONFIG_MCP320X,SIMPLE_SPI,UNUSED,UNUSED,UNUSED,mcp3551,,SPI_MODE_0,1000000,,
 Pressure 11 Click,https://www.mikroe.com/pressure-11-click,OKAY,CONFIG_IIO_ST_PRESS_I2C,I2C_IRQ,UNUSED,UNUSED,INPUT,lps33hw,0x5c,,,MIKROBUS_GPIO_INT,IRQ_TYPE_EDGE_RISING
 Pressure 3 Click,https://www.mikroe.com/pressure-3-click,LIMITED_FEAT,CONFIG_DPS310,I2C_IRQ,UNUSED,UNUSED,INPUT,dps310,0x76,,,MIKROBUS_GPIO_INT,IRQ_TYPE_EDGE_RISING
-Pressure 7 Click,https://www.mikroe.com/pressure-7-click,TESTING,CONFIG_MS5637,SIMPLE_I2C,UNUSED,UNUSED,UNUSED,ms5837,0x76,,,,
+Pressure 7 Click,https://www.mikroe.com/pressure-7-click,NEED_HELP_FROM_ELEKTRONIKA,CONFIG_MS5637,SIMPLE_I2C,UNUSED,UNUSED,UNUSED,ms5837,0x76,,,,
 Pressure Click,https://www.mikroe.com/pressure-click,LIMITED_FEAT,CONFIG_IIO_ST_PRESS,SIMPLE_I2C,UNUSED,UNUSED,UNUSED,lps331ap,0x5d,,,,
 Proximity 10 Click,https://www.mikroe.com/proximity-10-click,OKAY,CONFIG_SI1145,I2C_IRQ,UNUSED,UNUSED,INPUT,si1143,0x5a,,,MIKROBUS_GPIO_INT,IRQ_TYPE_EDGE_FALLING
 Proximity 5 Click,https://www.mikroe.com/proximity-5-click,TESTING,CONFIG_VCNL4035,I2C_IRQ,UNUSED,UNUSED,INPUT,vcnl4035,0x60,,,MIKROBUS_GPIO_INT,IRQ_TYPE_LEVEL_LOW
